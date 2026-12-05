@@ -29,6 +29,18 @@
       "start": "2027-03-29",
       "end": "2027-04-04",
       "url": "https://rpgsu.org/events/online2026"
+    },
+    {
+      "name": "Back to Black 2027",
+      "start": "2027-02-04",
+      "end": "2027-02-07",
+      "url": "https://tracker.gamesdonequick.com/tracker/event/BTB27"
+    },
+    {
+      "name": "ESA Winter 2027",
+      "start": "2027-02-26",
+      "end": "2027-03-06",
+      "url": "https://esamarathon.com/"
     }
   ]
 }
