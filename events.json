@@ -31,22 +31,28 @@
       "url": "https://www.ausspeedruns.com/ASO2027"
     },
     {
-      "name": "RPGSU Online 2026",
-      "start": "2027-03-29",
-      "end": "2027-04-04",
-      "url": "https://rpgsu.org/events/online2026"
-    },
-    {
       "name": "Back to Black 2027",
       "start": "2027-02-04",
       "end": "2027-02-07",
       "url": "https://tracker.gamesdonequick.com/tracker/event/BTB27"
     },
     {
+      "name": "BSG Plus 2027",
+      "start": "2027-02-20",
+      "end": "2027-02-27",
+      "url": "https://bsgmarathon.com/events/bsgplus27"
+    },
+    {
       "name": "ESA Winter 2027",
       "start": "2027-02-26",
       "end": "2027-03-06",
       "url": "https://esamarathon.com/"
+    },
+    {
+      "name": "Frost Fatales 2027",
+      "start": "2027-03-14",
+      "end": "2027-03-20",
+      "url": "https://tracker.gamesdonequick.com/tracker/event/frostfatales2027"
     }
   ]
 }
